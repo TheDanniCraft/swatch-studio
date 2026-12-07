@@ -15,7 +15,7 @@
     "color-name-list": "^14.86.0",
     "framer-motion": "^14.14.0",
     "nearest-color": "^0.4.4",
-    "next": "16.4.6",
+    "next": "16.5.1",
     "next-themes": "^0.4.6",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
@@ -24,7 +24,7 @@
     "postcss": "^8.5.33",
     "tailwindcss": "^4.3.5",
     "eslint": "^10.15.0",
-    "eslint-config-next": "16.4.6",
+    "eslint-config-next": "16.5.1",
     "@tailwindcss/postcss": "4.3.5"
   }
 }
