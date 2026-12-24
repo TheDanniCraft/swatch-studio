@@ -12,7 +12,7 @@
     "@heroui/react": "3.2.7",
     "@heroui/styles": "3.2.7",
     "@tabler/icons-react": "^3.52.0",
-    "color-name-list": "^14.86.0",
+    "color-name-list": "^14.90.0",
     "framer-motion": "^14.14.0",
     "nearest-color": "^0.4.4",
     "next": "16.4.6",
